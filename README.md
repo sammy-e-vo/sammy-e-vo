@@ -21,7 +21,7 @@ a tiny cartoon me in a 3d printed tv. wip.<br><br>
 <td align="center" valign="top" width="33%">
 <a href="https://sammy-e-vo.github.io/the-archer/"><img src="pictures/the-archer.png" width="210" alt="the archer stamp"></a><br>
 <b><a href="https://sammy-e-vo.github.io/the-archer/">the archer</a></b><br>
-a glowing archer made of letters.<br><br>
+a glowing archer in ascii art.<br><br>
 <sub>python · javascript · ascii art</sub>
 </td>
 </tr>
@@ -29,7 +29,7 @@ a glowing archer made of letters.<br><br>
 <td align="center" valign="top" width="33%">
 <a href="https://sammy-e-vo.github.io/winnie-the-pooh/"><img src="pictures/winnie-the-pooh.png" width="210" alt="winnie the pooh stamp"></a><br>
 <b><a href="https://sammy-e-vo.github.io/winnie-the-pooh/">winnie the pooh</a></b><br>
-a pooh and piglet story made of letters.<br><br>
+a pooh and piglet story in ascii art.<br><br>
 <sub>python · javascript · ascii art</sub>
 </td>
 <td align="center" valign="top" width="33%">
