@@ -9,7 +9,7 @@
 <td align="center" valign="top" width="33%">
 <a href="https://sammy-e-vo.github.io/#specs"><img src="pictures/button-coaster.png" width="210" alt="button coaster stamp"></a><br>
 <b><a href="https://sammy-e-vo.github.io/#specs">button coaster</a></b><br>
-a giant sewing button for your drink. my first 3d print.<br><br>
+a giant sewing button for your drink.<br><br>
 <sub>anycubic i3 mega · pla · cad</sub>
 </td>
 <td align="center" valign="top" width="33%">
