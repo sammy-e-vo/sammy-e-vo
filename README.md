@@ -15,7 +15,7 @@ a giant sewing button for your drink.<br><br>
 <td align="center" valign="top" width="33%">
 <a href="https://sammy-e-vo.github.io/mini-sammy/"><img src="pictures/mini-sammy.png" width="210" alt="mini sammy stamp"></a><br>
 <b><a href="https://sammy-e-vo.github.io/mini-sammy/">mini sammy</a></b><br>
-a tiny cartoon me in a 3d printed tv. wip.<br><br>
+a tiny cartoon me in a 3d printed tv.<br><br>
 <sub>cad · 3d printing · esp32-s3 · arduino · c++ · javascript</sub>
 </td>
 <td align="center" valign="top" width="33%">
