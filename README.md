@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="pictures/postcard.png" width="100%" alt="a postcard from sammy vo in atlanta: georgia girl, uga cs + cognitive science, swiftie forever, disney lover">
+<img src="pictures/postcard-2.png" width="100%" alt="a postcard from sammy vo: uga alum, cs + cognitive science, go dawgs. georgia. just making fun tech">
 
 <br>
 
